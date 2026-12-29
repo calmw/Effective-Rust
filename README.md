@@ -68,6 +68,8 @@
 - [CLI 日志分析器项目教程](docs/练手项目/CLI日志分析器.md)从统计错误行开始，逐步加入库模块、测试和命令参数。
 - [CLI 日志分析器多线程续篇](docs/练手项目/CLI日志分析器多线程续篇.md)并行统计多个文件，验证结果与串行版一致并传播读取错误。
 - [CLI 日志分析器正则过滤续篇](docs/练手项目/CLI日志分析器之正则过滤.md)用 `regex` 实现 `--pattern`，测试非法正则和零匹配。
+- [CLI 日志分析器 gzip 续篇](docs/练手项目/CLI日志分析器之Gzip流式解压.md)用 `flate2` 流式解压并复用逐行统计，测试损坏文件的错误传播。
+- [CLI 日志分析器目录扫描续篇](docs/练手项目/CLI日志分析器之目录扫描.md)用 `walkdir` 和 `globset` 递归收集普通及压缩日志。
 
 ### 常用第三方库
 
@@ -123,7 +125,7 @@
 6. 阅读 [Rust 模块如何组织](docs/模块如何组织.md)和 [Rust 测试入门](docs/Rust测试入门.md)，把练习拆成模块，并给关键行为补上测试。
 7. 学习[文件 I/O 与错误处理实战](docs/文件IO与错误处理实战.md)，再完成 [CLI 日志分析器](docs/练手项目/CLI日志分析器.md)，把路径、迭代器、集合和测试串起来。
 8. 用 [`serde`](docs/常用库/serde.md) 和 [`serde_json`](docs/常用库/serde_json.md)读写数据，完成[本地待办事项 CLI](docs/练手项目/本地待办事项CLI.md)。接着做[续篇的模块重构与集成测试](docs/练手项目/本地待办事项CLI续篇.md)，再用 [Clap 续篇](docs/练手项目/本地待办事项CLI之Clap参数解析.md)替换参数解析。然后阅读 [Rust 代码风格与惯用写法](docs/Rust代码风格与惯用写法.md)和 [Rust 调试与排错实战](docs/Rust调试与排错实战.md)，用测试保护改写并定位运行时错误。进一步用 [`anyhow`](docs/常用库/anyhow.md) 和 [`thiserror`](docs/常用库/thiserror.md)组织应用与库的错误。
-9. 阅读 [Rust 并发基础](docs/Rust并发基础.md)，完成 [CLI 日志分析器多线程续篇](docs/练手项目/CLI日志分析器多线程续篇.md)和[正则过滤续篇](docs/练手项目/CLI日志分析器之正则过滤.md)，再读[从线程和 channel 到 async/await](docs/从线程和Channel到异步.md)，进入 [Tokio](docs/常用库/tokio.md)和 [tracing](docs/常用库/tracing.md)。
+9. 阅读 [Rust 并发基础](docs/Rust并发基础.md)，先完成日志分析器的[多线程续篇](docs/练手项目/CLI日志分析器多线程续篇.md)，再依次加入[正则过滤](docs/练手项目/CLI日志分析器之正则过滤.md)、[gzip 流式解压](docs/练手项目/CLI日志分析器之Gzip流式解压.md)和[目录扫描](docs/练手项目/CLI日志分析器之目录扫描.md)。随后阅读[从线程和 channel 到 async/await](docs/从线程和Channel到异步.md)，进入 [Tokio](docs/常用库/tokio.md)和 [tracing](docs/常用库/tracing.md)。
 10. 用 [Reqwest](docs/常用库/reqwest.md)完成 [HTTP 健康检查器](docs/练手项目/HTTP健康检查器.md)，把异步请求、超时和并发限制用到 CLI 项目里。
 11. 根据方向做项目。Web 后端可学习 [Axum](docs/web/axum/README.md)和 [SQLx](docs/常用库/sqlx.md)。桌面工具可从 [egui](docs/桌面应用/egui/README.md)或 [Tauri](docs/桌面应用/tauri/README.md)入手。
 
