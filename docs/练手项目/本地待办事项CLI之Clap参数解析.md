@@ -1,4 +1,4 @@
-# 本地待办事项 CLI 续篇：用 Clap 解析参数
+# 本地待办事项 CLI 续篇：用 Clap 解析参数（3/3）
 
 从[模块重构与集成测试续篇](本地待办事项CLI续篇.md)开始。本篇只替换 `src/cli.rs`，保留模型、存储、入口和原有测试。命令仍采用 `todo-cli <文件> <子命令>`，操作仍是 `add <标题>`、`list`、`done <ID>` 和 `remove <ID>`。JSON 继续使用 `last_id`、`tasks` 以及每项任务的 `id`、`title`、`done`。
 
