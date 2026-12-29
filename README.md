@@ -12,6 +12,16 @@
 
 ## 文档目录
 
+### 语言基础
+
+- [Rust 基本语法](docs/Rust基本语法.md)介绍变量、基本类型、函数、表达式和控制流。
+
+- [所有权与借用](docs/所有权与借用.md)涵盖移动、复制、借用与切片。
+- [结构体与模式匹配](docs/结构体与模式匹配.md)涵盖结构体、方法、枚举、`match` 和 `if let`。
+- [迭代器](docs/迭代器.md)涵盖遍历方式、所有权、惰性适配器和收集结果。
+- [泛型与 Trait](docs/泛型与Trait.md)涵盖类型参数、Trait 约束、`impl Trait` 和 Trait 对象。
+- [生命周期](docs/生命周期.md)涵盖引用的有效范围、生命周期省略和包含引用的结构体。
+
 ### 集合类型
 
 - [`HashMap`](docs/HashMap.md)：键值映射、查询与更新、`entry` API、集合构造、所有权、性能和并发使用。
@@ -34,6 +44,12 @@
 
 ### 工程组织
 
+- [文件 I/O 与错误处理实战](docs/文件IO与错误处理实战.md)介绍路径、文本读取、逐行处理与错误传播。
+- [从线程和 channel 到 async/await](docs/从线程和Channel到异步.md)介绍后台线程、消息传递和异步等待。
+- [CLI 日志分析器项目教程](docs/CLI日志分析器.md)从统计错误行开始，逐步加入库模块、测试和命令参数。
+
+- [Cargo 入门](docs/Cargo.md)涵盖创建项目、构建、运行、测试和管理依赖。
+- [Rust 测试入门](docs/Rust测试入门.md)介绍单元测试、集成测试与文档测试。
 - [Rust 模块如何组织](docs/模块如何组织.md)：package、crate 与 module 的关系，`lib.rs`、`main.rs`、`mod`、`use`、`pub use`、可见性、工作空间及分层最佳实践。
 
 ### 常用第三方库
@@ -82,18 +98,16 @@
 
 如果刚开始学习 Rust，可以按照下面的顺序阅读：
 
-1. [字符串的常用方法](docs/字符串的常用方法.md)，熟悉 `String`、`&str` 和 UTF-8；
-2. [`Some` 与 `Option<T>`](docs/Some.md)，理解 Rust 如何表达可能缺失的值；
-3. [`Result<T, E>`](docs/Result.md)，学习可恢复错误和 `?`；
-4. [`HashMap`](docs/HashMap.md) 与 [`HashSet`](docs/HashSet.md)，掌握常用集合及所有权问题；
-5. [常用函数](docs/常用函数.md)，进一步理解复制、克隆和组合子；
-6. [闭包语法解释](docs/语法解释.md)，理解迭代器和 `entry` API 中常见的闭包；
-7. [`derive`](docs/derive.md)，学习如何为自己的类型生成或设计 trait 实现；
-8. [Rust 模块如何组织](docs/模块如何组织.md)，把单文件示例组织成可维护的 crate；
-9. [`serde`](docs/常用库/serde.md)、[`serde_json`](docs/常用库/serde_json.md)，掌握实际项目中的数据转换；
-10. [`anyhow`](docs/常用库/anyhow.md)、[`thiserror`](docs/常用库/thiserror.md)，建立应用层和库层的错误边界；
-11. [`tokio`](docs/常用库/tokio.md)、[`tracing`](docs/常用库/tracing.md)，学习异步程序及其可观察性；
-12. 根据项目方向选择后续内容：CLI 阅读 [`clap`](docs/常用库/clap.md)，Web 后端阅读 [`axum`](docs/常用库/axum.md)、[`reqwest`](docs/常用库/reqwest.md) 和 [`sqlx`](docs/常用库/sqlx.md)。
+1. 用 [Cargo](docs/Cargo.md) 创建练习项目，再学 [Rust 基本语法](docs/Rust基本语法.md)，练习变量、函数、表达式和控制流。
+2. 学习[所有权与借用](docs/所有权与借用.md)，再用[字符串的常用方法](docs/字符串的常用方法.md)练习 `String`、`&str` 和切片。
+3. 学习[结构体与模式匹配](docs/结构体与模式匹配.md)，再阅读 [`Option<T>`](docs/Some.md) 和 [`Result<T, E>`](docs/Result.md)，处理缺失值和可恢复错误。
+4. 从[闭包语法](docs/语法解释.md)读懂 `|value| ...`，再学习[迭代器](docs/迭代器.md)，用 [`HashMap`](docs/HashMap.md) 和 [`HashSet`](docs/HashSet.md)练习收集与去重。[常用函数](docs/常用函数.md)可用于复习复制、克隆和组合子。
+5. 学习[泛型与 Trait](docs/泛型与Trait.md)和 [`derive`](docs/derive.md)，理解类型约束及自动生成的 Trait 实现。再用[生命周期](docs/生命周期.md)读懂带多个引用参数的函数签名。
+6. 阅读 [Rust 模块如何组织](docs/模块如何组织.md)和 [Rust 测试入门](docs/Rust测试入门.md)，把练习拆成模块，并给关键行为补上测试。
+7. 学习[文件 I/O 与错误处理实战](docs/文件IO与错误处理实战.md)，再完成 [CLI 日志分析器](docs/CLI日志分析器.md)，把路径、迭代器、集合和测试串起来。
+8. 用 [`serde`](docs/常用库/serde.md) 和 [`serde_json`](docs/常用库/serde_json.md)读写数据，再用 [`anyhow`](docs/常用库/anyhow.md) 和 [`thiserror`](docs/常用库/thiserror.md)组织应用与库的错误。
+9. 阅读[从线程和 channel 到 async/await](docs/从线程和Channel到异步.md)，再学 [Tokio](docs/常用库/tokio.md)和 [tracing](docs/常用库/tracing.md)。
+10. 根据方向做项目。用 [clap](docs/常用库/clap.md)扩展 CLI。Web 后端可学习 [Axum](docs/web/axum/README.md)和 [SQLx](docs/常用库/sqlx.md)。桌面工具可从 [egui](docs/桌面应用/egui/README.md)或 [Tauri](docs/桌面应用/tauri/README.md)入手。
 
 已经有 Rust 基础时，可以直接从具体问题对应的文档开始阅读。
 
