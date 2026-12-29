@@ -14,6 +14,9 @@
 
 ### 语言基础
 
+- [读懂 Rust 编译错误](docs/读懂Rust编译错误.md)练习定位类型、移动和借用错误。
+- [用类型表达业务规则](docs/用类型表达业务规则.md)用私有字段、枚举和 `TryFrom` 表达约束。
+
 - [Rust 基本语法](docs/Rust基本语法.md)介绍变量、基本类型、函数、表达式和控制流。
 
 - [所有权与借用](docs/所有权与借用.md)涵盖移动、复制、借用与切片。
@@ -46,11 +49,17 @@
 
 - [文件 I/O 与错误处理实战](docs/文件IO与错误处理实战.md)介绍路径、文本读取、逐行处理与错误传播。
 - [从线程和 channel 到 async/await](docs/从线程和Channel到异步.md)介绍后台线程、消息传递和异步等待。
-- [CLI 日志分析器项目教程](docs/CLI日志分析器.md)从统计错误行开始，逐步加入库模块、测试和命令参数。
 
 - [Cargo 入门](docs/Cargo.md)涵盖创建项目、构建、运行、测试和管理依赖。
 - [Rust 测试入门](docs/Rust测试入门.md)介绍单元测试、集成测试与文档测试。
 - [Rust 模块如何组织](docs/模块如何组织.md)：package、crate 与 module 的关系，`lib.rs`、`main.rs`、`mod`、`use`、`pub use`、可见性、工作空间及分层最佳实践。
+
+### 练手项目
+
+- [本地待办事项 CLI](docs/练手项目/本地待办事项CLI.md)练习状态更新、JSON 持久化和错误处理。
+- [本地待办事项 CLI 续篇](docs/练手项目/本地待办事项CLI续篇.md)练习模块重构、旧数据兼容和 CLI 集成测试。
+
+- [CLI 日志分析器项目教程](docs/练手项目/CLI日志分析器.md)从统计错误行开始，逐步加入库模块、测试和命令参数。
 
 ### 常用第三方库
 
@@ -99,13 +108,13 @@
 如果刚开始学习 Rust，可以按照下面的顺序阅读：
 
 1. 用 [Cargo](docs/Cargo.md) 创建练习项目，再学 [Rust 基本语法](docs/Rust基本语法.md)，练习变量、函数、表达式和控制流。
-2. 学习[所有权与借用](docs/所有权与借用.md)，再用[字符串的常用方法](docs/字符串的常用方法.md)练习 `String`、`&str` 和切片。
+2. 学习[所有权与借用](docs/所有权与借用.md)，配合[读懂 Rust 编译错误](docs/读懂Rust编译错误.md)练习排查移动和借用问题，再用[字符串的常用方法](docs/字符串的常用方法.md)练习 `String`、`&str` 和切片。
 3. 学习[结构体与模式匹配](docs/结构体与模式匹配.md)，再阅读 [`Option<T>`](docs/Some.md) 和 [`Result<T, E>`](docs/Result.md)，处理缺失值和可恢复错误。
 4. 从[闭包语法](docs/语法解释.md)读懂 `|value| ...`，再学习[迭代器](docs/迭代器.md)，用 [`HashMap`](docs/HashMap.md) 和 [`HashSet`](docs/HashSet.md)练习收集与去重。[常用函数](docs/常用函数.md)可用于复习复制、克隆和组合子。
-5. 学习[泛型与 Trait](docs/泛型与Trait.md)和 [`derive`](docs/derive.md)，理解类型约束及自动生成的 Trait 实现。再用[生命周期](docs/生命周期.md)读懂带多个引用参数的函数签名。
+5. 学习[泛型与 Trait](docs/泛型与Trait.md)和 [`derive`](docs/derive.md)，再练习[用类型表达业务规则](docs/用类型表达业务规则.md)。用[生命周期](docs/生命周期.md)读懂带多个引用参数的函数签名。
 6. 阅读 [Rust 模块如何组织](docs/模块如何组织.md)和 [Rust 测试入门](docs/Rust测试入门.md)，把练习拆成模块，并给关键行为补上测试。
-7. 学习[文件 I/O 与错误处理实战](docs/文件IO与错误处理实战.md)，再完成 [CLI 日志分析器](docs/CLI日志分析器.md)，把路径、迭代器、集合和测试串起来。
-8. 用 [`serde`](docs/常用库/serde.md) 和 [`serde_json`](docs/常用库/serde_json.md)读写数据，再用 [`anyhow`](docs/常用库/anyhow.md) 和 [`thiserror`](docs/常用库/thiserror.md)组织应用与库的错误。
+7. 学习[文件 I/O 与错误处理实战](docs/文件IO与错误处理实战.md)，再完成 [CLI 日志分析器](docs/练手项目/CLI日志分析器.md)，把路径、迭代器、集合和测试串起来。
+8. 用 [`serde`](docs/常用库/serde.md) 和 [`serde_json`](docs/常用库/serde_json.md)读写数据，完成[本地待办事项 CLI](docs/练手项目/本地待办事项CLI.md)。接着做[续篇的模块重构与集成测试](docs/练手项目/本地待办事项CLI续篇.md)，再用 [`anyhow`](docs/常用库/anyhow.md) 和 [`thiserror`](docs/常用库/thiserror.md)组织应用与库的错误。
 9. 阅读[从线程和 channel 到 async/await](docs/从线程和Channel到异步.md)，再学 [Tokio](docs/常用库/tokio.md)和 [tracing](docs/常用库/tracing.md)。
 10. 根据方向做项目。用 [clap](docs/常用库/clap.md)扩展 CLI。Web 后端可学习 [Axum](docs/web/axum/README.md)和 [SQLx](docs/常用库/sqlx.md)。桌面工具可从 [egui](docs/桌面应用/egui/README.md)或 [Tauri](docs/桌面应用/tauri/README.md)入手。
 

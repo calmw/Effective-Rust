@@ -131,4 +131,4 @@ WARN 1
 - `use log_analyzer` 找不到库时，检查项目名是否为 `log-analyzer`、文件是否在 `src/lib.rs`，并留意 Rust 代码里的下划线。
 - 不要用 `contains("ERROR")` 统计级别，否则正文和 `ERRORS` 都可能被误计。
 - 增加一个无效 UTF-8 输入测试，确认读取失败会返回 `Err`。
-- 用 [clap](常用库/clap.md)加入 `--level ERROR` 过滤选项，再用 [serde_json](常用库/serde_json.md)实现 `--json` 输出。保留原有的文本输出并分别测试两种格式。
+- 用 [clap](../常用库/clap.md)加入 `--level ERROR` 过滤选项，再用 [serde_json](../常用库/serde_json.md)实现 `--json` 输出。保留原有的文本输出并分别测试两种格式。
