@@ -66,6 +66,7 @@
 - [本地待办事项 CLI 续篇](docs/练手项目/本地待办事项CLI续篇-2.md)练习模块重构、旧数据兼容和 CLI 集成测试。
 - [本地待办事项 CLI 的 Clap 续篇](docs/练手项目/本地待办事项CLI之Clap参数解析-3.md)练习子命令、类型化参数和兼容性测试。
 - [本地待办事项 Axum REST API 续篇](docs/练手项目/本地待办事项之AxumRESTAPI-4.md)练习内存状态、HTTP 路由和接口集成测试。
+- [本地待办事项 SQLite 持久化续篇](docs/练手项目/本地待办事项之SQLxSQLite持久化-5.md)练习 SQLx 迁移、参数绑定和数据库重开测试。
 - [HTTP 健康检查器](docs/练手项目/HTTP健康检查器.md)用 Clap、Tokio 和 Reqwest 练习批量请求、超时和并发限制。
 
 - [CLI 日志分析器项目教程](docs/练手项目/CLI日志分析器-1.md)从统计错误行开始，逐步加入库模块、测试和命令参数。
@@ -130,7 +131,7 @@
 8. 用 [`serde`](docs/常用库/serde.md) 和 [`serde_json`](docs/常用库/serde_json.md)读写数据，完成[本地待办事项 CLI](docs/练手项目/本地待办事项CLI-1.md)。接着做[续篇的模块重构与集成测试](docs/练手项目/本地待办事项CLI续篇-2.md)，再用 [Clap 续篇](docs/练手项目/本地待办事项CLI之Clap参数解析-3.md)替换参数解析。然后阅读 [Rust 代码风格与惯用写法](docs/Rust代码风格与惯用写法.md)和 [Rust 调试与排错实战](docs/Rust调试与排错实战.md)，用测试保护改写并定位运行时错误。进一步用 [`anyhow`](docs/常用库/anyhow.md) 和 [`thiserror`](docs/常用库/thiserror.md)组织应用与库的错误。
 9. 阅读 [Rust 并发基础](docs/Rust并发基础.md)，先完成日志分析器的[多线程续篇](docs/练手项目/CLI日志分析器多线程续篇-2.md)，再依次加入[正则过滤](docs/练手项目/CLI日志分析器之正则过滤-3.md)、[gzip 流式解压](docs/练手项目/CLI日志分析器之Gzip流式解压-4.md)和[目录扫描](docs/练手项目/CLI日志分析器之目录扫描-5.md)。随后阅读[从线程和 channel 到 async/await](docs/从线程和Channel到异步.md)，进入 [Tokio](docs/常用库/tokio.md)和 [tracing](docs/常用库/tracing.md)。
 10. 用 [Reqwest](docs/常用库/reqwest.md)完成 [HTTP 健康检查器](docs/练手项目/HTTP健康检查器.md)，把异步请求、超时和并发限制用到 CLI 项目里。
-11. 根据方向做项目。Web 后端可先读 [Axum](docs/web/axum/README.md)，再完成[待办事项 REST API](docs/练手项目/本地待办事项之AxumRESTAPI-4.md)，跑通内存版接口和集成测试后再学习 [SQLx](docs/常用库/sqlx.md)。桌面工具可从 [egui](docs/桌面应用/egui/README.md)或 [Tauri](docs/桌面应用/tauri/README.md)入手。
+11. 根据方向做项目。Web 后端可先读 [Axum](docs/web/axum/README.md)，完成[内存版待办事项 REST API](docs/练手项目/本地待办事项之AxumRESTAPI-4.md)，再结合 [SQLx](docs/常用库/sqlx.md)完成 [SQLite 持久化续篇](docs/练手项目/本地待办事项之SQLxSQLite持久化-5.md)。桌面工具可从 [egui](docs/桌面应用/egui/README.md)或 [Tauri](docs/桌面应用/tauri/README.md)入手。
 
 已经有 Rust 基础时，可以直接从具体问题对应的文档开始阅读。
 

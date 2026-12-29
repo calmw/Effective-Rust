@@ -16,6 +16,7 @@
 2. [模块重构与集成测试](本地待办事项CLI续篇-2.md)
 3. [用 Clap 解析参数](本地待办事项CLI之Clap参数解析-3.md)
 4. [用 Axum 写 REST API](本地待办事项之AxumRESTAPI-4.md)
+5. [用 SQLx 和 SQLite 持久化](本地待办事项之SQLxSQLite持久化-5.md)
 
 ## 独立项目
 
