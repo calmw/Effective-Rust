@@ -41,6 +41,8 @@
 
 ### 常用语法与方法
 
+- [Rust 代码风格与惯用写法](docs/Rust代码风格与惯用写法.md)结合日志分析器和待办 CLI 练习命名、格式化、Clippy 和惯用写法。
+
 - [常用函数](docs/常用函数.md)：`copied()`、`cloned()`、`clone()`、`Option::map()` 和 `map_or()` 的区别与正确使用。
 - [闭包语法解释](docs/语法解释.md)：`|| 30`、`|key| key.len()`、环境捕获、`Fn`/`FnMut`/`FnOnce` 和 `HashMap::entry`。
 - [`derive`](docs/derive.md)：自动派生 trait、常用内置派生、泛型约束、自定义派生及派生与手写实现的选择。
@@ -49,6 +51,7 @@
 
 - [文件 I/O 与错误处理实战](docs/文件IO与错误处理实战.md)介绍路径、文本读取、逐行处理与错误传播。
 - [从线程和 channel 到 async/await](docs/从线程和Channel到异步.md)介绍后台线程、消息传递和异步等待。
+- [Rust 并发基础](docs/Rust并发基础.md)介绍线程、channel、共享状态、`Send` 与 `Sync`。
 
 - [Cargo 入门](docs/Cargo.md)涵盖创建项目、构建、运行、测试和管理依赖。
 - [Rust 测试入门](docs/Rust测试入门.md)介绍单元测试、集成测试与文档测试。
@@ -60,6 +63,7 @@
 - [本地待办事项 CLI 续篇](docs/练手项目/本地待办事项CLI续篇.md)练习模块重构、旧数据兼容和 CLI 集成测试。
 
 - [CLI 日志分析器项目教程](docs/练手项目/CLI日志分析器.md)从统计错误行开始，逐步加入库模块、测试和命令参数。
+- [CLI 日志分析器多线程续篇](docs/练手项目/CLI日志分析器多线程续篇.md)并行统计多个文件，验证结果与串行版一致并传播读取错误。
 
 ### 常用第三方库
 
@@ -114,8 +118,8 @@
 5. 学习[泛型与 Trait](docs/泛型与Trait.md)和 [`derive`](docs/derive.md)，再练习[用类型表达业务规则](docs/用类型表达业务规则.md)。用[生命周期](docs/生命周期.md)读懂带多个引用参数的函数签名。
 6. 阅读 [Rust 模块如何组织](docs/模块如何组织.md)和 [Rust 测试入门](docs/Rust测试入门.md)，把练习拆成模块，并给关键行为补上测试。
 7. 学习[文件 I/O 与错误处理实战](docs/文件IO与错误处理实战.md)，再完成 [CLI 日志分析器](docs/练手项目/CLI日志分析器.md)，把路径、迭代器、集合和测试串起来。
-8. 用 [`serde`](docs/常用库/serde.md) 和 [`serde_json`](docs/常用库/serde_json.md)读写数据，完成[本地待办事项 CLI](docs/练手项目/本地待办事项CLI.md)。接着做[续篇的模块重构与集成测试](docs/练手项目/本地待办事项CLI续篇.md)，再用 [`anyhow`](docs/常用库/anyhow.md) 和 [`thiserror`](docs/常用库/thiserror.md)组织应用与库的错误。
-9. 阅读[从线程和 channel 到 async/await](docs/从线程和Channel到异步.md)，再学 [Tokio](docs/常用库/tokio.md)和 [tracing](docs/常用库/tracing.md)。
+8. 用 [`serde`](docs/常用库/serde.md) 和 [`serde_json`](docs/常用库/serde_json.md)读写数据，完成[本地待办事项 CLI](docs/练手项目/本地待办事项CLI.md)。接着做[续篇的模块重构与集成测试](docs/练手项目/本地待办事项CLI续篇.md)，再阅读 [Rust 代码风格与惯用写法](docs/Rust代码风格与惯用写法.md)，用已有测试保护改写。进一步用 [`anyhow`](docs/常用库/anyhow.md) 和 [`thiserror`](docs/常用库/thiserror.md)组织应用与库的错误。
+9. 阅读 [Rust 并发基础](docs/Rust并发基础.md)，完成 [CLI 日志分析器多线程续篇](docs/练手项目/CLI日志分析器多线程续篇.md)，再读[从线程和 channel 到 async/await](docs/从线程和Channel到异步.md)，进入 [Tokio](docs/常用库/tokio.md)和 [tracing](docs/常用库/tracing.md)。
 10. 根据方向做项目。用 [clap](docs/常用库/clap.md)扩展 CLI。Web 后端可学习 [Axum](docs/web/axum/README.md)和 [SQLx](docs/常用库/sqlx.md)。桌面工具可从 [egui](docs/桌面应用/egui/README.md)或 [Tauri](docs/桌面应用/tauri/README.md)入手。
 
 已经有 Rust 基础时，可以直接从具体问题对应的文档开始阅读。
