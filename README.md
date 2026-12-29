@@ -74,6 +74,7 @@
 - [CLI 日志分析器正则过滤续篇](docs/练手项目/CLI日志分析器之正则过滤-3.md)用 `regex` 实现 `--pattern`，测试非法正则和零匹配。
 - [CLI 日志分析器 gzip 续篇](docs/练手项目/CLI日志分析器之Gzip流式解压-4.md)用 `flate2` 流式解压并复用逐行统计，测试损坏文件的错误传播。
 - [CLI 日志分析器目录扫描续篇](docs/练手项目/CLI日志分析器之目录扫描-5.md)用 `walkdir` 和 `globset` 递归收集普通及压缩日志。
+- [CLI 日志分析器桌面界面续篇](docs/练手项目/CLI日志分析器之egui桌面界面-6.md)用 egui 和 eframe 复用日志分析逻辑。
 
 ### 常用第三方库
 
@@ -131,7 +132,7 @@
 8. 用 [`serde`](docs/常用库/serde.md) 和 [`serde_json`](docs/常用库/serde_json.md)读写数据，完成[本地待办事项 CLI](docs/练手项目/本地待办事项CLI-1.md)。接着做[续篇的模块重构与集成测试](docs/练手项目/本地待办事项CLI续篇-2.md)，再用 [Clap 续篇](docs/练手项目/本地待办事项CLI之Clap参数解析-3.md)替换参数解析。然后阅读 [Rust 代码风格与惯用写法](docs/Rust代码风格与惯用写法.md)和 [Rust 调试与排错实战](docs/Rust调试与排错实战.md)，用测试保护改写并定位运行时错误。进一步用 [`anyhow`](docs/常用库/anyhow.md) 和 [`thiserror`](docs/常用库/thiserror.md)组织应用与库的错误。
 9. 阅读 [Rust 并发基础](docs/Rust并发基础.md)，先完成日志分析器的[多线程续篇](docs/练手项目/CLI日志分析器多线程续篇-2.md)，再依次加入[正则过滤](docs/练手项目/CLI日志分析器之正则过滤-3.md)、[gzip 流式解压](docs/练手项目/CLI日志分析器之Gzip流式解压-4.md)和[目录扫描](docs/练手项目/CLI日志分析器之目录扫描-5.md)。随后阅读[从线程和 channel 到 async/await](docs/从线程和Channel到异步.md)，进入 [Tokio](docs/常用库/tokio.md)和 [tracing](docs/常用库/tracing.md)。
 10. 用 [Reqwest](docs/常用库/reqwest.md)完成 [HTTP 健康检查器](docs/练手项目/HTTP健康检查器.md)，把异步请求、超时和并发限制用到 CLI 项目里。
-11. 根据方向做项目。Web 后端可先读 [Axum](docs/web/axum/README.md)，完成[内存版待办事项 REST API](docs/练手项目/本地待办事项之AxumRESTAPI-4.md)，再结合 [SQLx](docs/常用库/sqlx.md)完成 [SQLite 持久化续篇](docs/练手项目/本地待办事项之SQLxSQLite持久化-5.md)。桌面工具可从 [egui](docs/桌面应用/egui/README.md)或 [Tauri](docs/桌面应用/tauri/README.md)入手。
+11. 根据方向做项目。Web 后端可先读 [Axum](docs/web/axum/README.md)，完成[内存版待办事项 REST API](docs/练手项目/本地待办事项之AxumRESTAPI-4.md)，再结合 [SQLx](docs/常用库/sqlx.md)完成 [SQLite 持久化续篇](docs/练手项目/本地待办事项之SQLxSQLite持久化-5.md)。桌面方向可阅读 [egui](docs/桌面应用/egui/README.md)并完成[日志分析器桌面界面续篇](docs/练手项目/CLI日志分析器之egui桌面界面-6.md)，也可以从 [Tauri](docs/桌面应用/tauri/README.md)入手。
 
 已经有 Rust 基础时，可以直接从具体问题对应的文档开始阅读。
 
